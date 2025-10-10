@@ -1,3 +1,5 @@
+# Greeting Generator :
+
 name=(input("enter your name:"))
 age=(input("enter your age:"))
 greeting=(input("type any message:"))
