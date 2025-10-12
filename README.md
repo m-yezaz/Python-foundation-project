@@ -1,9 +1,16 @@
 # Python-foundation-projects
+
 A growing collection of Python projects focused on building practical coding skills, problem-solving ability, and real-world project experience.
+<<<<<<< HEAD
 
 Each project focuses on practical understanding, problem-solving, and logic building for real-world coding and remote job preparation.
 
  Topics:
+=======
+Each project focuses on practical understanding, problem-solving, and logic building for real-world coding.
+
+ Topics Covering :
+>>>>>>> e32f45ac4584f131e16667d3a323ccfb4111b5cb
 
 Comments, Modules, and pip
 
@@ -43,4 +50,8 @@ Python Libraries (math, random, datetime, os, sys, etc.)
 
 Mini Projects combining multiple concepts
 
+<<<<<<< HEAD
 Each project demonstrates how to use these topics in real-life scenarios to build strong logic and coding confidence.
+=======
+Each project demonstrates how to use these topics in real-life scenarios to build strong logic in coding.
+>>>>>>> e32f45ac4584f131e16667d3a323ccfb4111b5cb
