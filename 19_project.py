@@ -1,4 +1,4 @@
-# Finding  your name in the List :
+# Finding your name in the List :
 
 name_list=["yezaz","shashank","khalandhar","karthik","bhanu"]
 

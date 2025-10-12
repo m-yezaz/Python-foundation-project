@@ -1,4 +1,5 @@
-# data=(input("enter the any  function : "))
+# Find the Function Type :
+
 data=(input("enter the any function : "))
 t2=type(data)
 print("The funtion is :",data)

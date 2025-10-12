@@ -1,4 +1,4 @@
-# finding the greater number of user
+# finding the greatest number from entered by user
 
 a1=int(input("enter the number 1 :"))
 a2=int(input("enter the number 2 :"))

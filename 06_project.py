@@ -1,4 +1,4 @@
-# from basic info to story generator
+# From basic info to story generator
 
 name=input("enter the name of the person:")
 place=input("enter the place of the person:")
